@@ -108,5 +108,12 @@
             <TableColumn fx:id="colPrecio" prefWidth="110.0" text="Precio total" />
          </columns>
       </TableView>
+      <HBox alignment="CENTER_LEFT" spacing="20.0">
+         <children>
+            <Label fx:id="lblTotalPedidos" text="Total de pedidos: 0" />
+            <Label fx:id="lblSumaPrecios" text="Suma total: $0" />
+         </children>
+      </HBox>
    </children>
 </VBox>
+
